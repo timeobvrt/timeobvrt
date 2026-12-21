@@ -17,7 +17,7 @@ I'm passionate about software development and enjoy building useful projects whi
 ## 📌 Recently updated
 
 
-- **[CraftHub](https://github.com/timeobvrt/CraftHub)** —  *(updated 2 months ago)*
+- **[CraftHub](https://github.com/timeobvrt/CraftHub)** —  *(updated 3 months ago)*
 
 ---
 
@@ -25,20 +25,20 @@ I'm passionate about software development and enjoy building useful projects whi
 
 ```text
 💻 Languages
-unknown                            4h 19m 27s   ████████░░░░░░░░░░░░░░░░░  30.74%
-C                                  4h 7m 45s    ████████░░░░░░░░░░░░░░░░░  29.35%
-TypeScript                         2h 35m 29s   █████░░░░░░░░░░░░░░░░░░░░  18.42%
-Rust                               57m 26s      ██░░░░░░░░░░░░░░░░░░░░░░░  6.80%
-CSS                                36m 34s      ██░░░░░░░░░░░░░░░░░░░░░░░  4.33%
+unknown                            4h 23m 43s   ████████░░░░░░░░░░░░░░░░░  31.01%
+C                                  4h 7m 45s    ████████░░░░░░░░░░░░░░░░░  29.14%
+TypeScript                         2h 35m 29s   █████░░░░░░░░░░░░░░░░░░░░  18.28%
+Rust                               57m 26s      ██░░░░░░░░░░░░░░░░░░░░░░░  6.75%
+CSS                                36m 34s      ██░░░░░░░░░░░░░░░░░░░░░░░  4.30%
 
 📁 Projects
-portfolio-photos                   4h 24m 52s   ██████████░░░░░░░░░░░░░░░  37.13%
-G-PSU-100-LIL-1-1-myls-18          2h 47m 41s   ██████░░░░░░░░░░░░░░░░░░░  23.50%
-G-CPE-110-LIL-1-1-organized-1      1h 41m 10s   ████░░░░░░░░░░░░░░░░░░░░░  14.18%
-axeno                              1h 8m 52s    ███░░░░░░░░░░░░░░░░░░░░░░  9.65%
-G-MAT-100-LIL-1-1-104neutrinos-1   56m 0s       ██░░░░░░░░░░░░░░░░░░░░░░░  7.85%
+portfolio-photos                   4h 28m 52s   ██████████░░░░░░░░░░░░░░░  37.15%
+G-PSU-100-LIL-1-1-myls-18          2h 47m 41s   ██████░░░░░░░░░░░░░░░░░░░  23.17%
+G-CPE-110-LIL-1-1-organized-1      1h 41m 10s   ████░░░░░░░░░░░░░░░░░░░░░  13.98%
+axeno                              1h 11m 6s    ███░░░░░░░░░░░░░░░░░░░░░░  9.83%
+G-MAT-100-LIL-1-1-104neutrinos-1   56m 0s       ██░░░░░░░░░░░░░░░░░░░░░░░  7.74%
 
-Total: 11 hrs 10 mins
+Total: 11 hrs 16 mins
 ```
 
 ---
