@@ -25,20 +25,20 @@ I'm passionate about software development and enjoy building useful projects whi
 
 ```text
 💻 Languages
-C                                   2h 33m 24s   █████████░░░░░░░░░░░░░░░░  34.52%
-unknown                             2h 1m 9s     ███████░░░░░░░░░░░░░░░░░░  27.26%
-TypeScript                          1h 41m 23s   ██████░░░░░░░░░░░░░░░░░░░  22.82%
-Makefile                            27m 55s      ██░░░░░░░░░░░░░░░░░░░░░░░  6.28%
-JSON                                14m 1s       █░░░░░░░░░░░░░░░░░░░░░░░░  3.15%
+C                                   2h 33m 24s   ██████████████░░░░░░░░░░░  56.00%
+unknown                             1h 12m 59s   ███████░░░░░░░░░░░░░░░░░░  26.64%
+Makefile                            27m 55s      ███░░░░░░░░░░░░░░░░░░░░░░  10.19%
+JSON                                9m 15s       █░░░░░░░░░░░░░░░░░░░░░░░░  3.38%
+Ignore List                         6m 53s       █░░░░░░░░░░░░░░░░░░░░░░░░  2.51%
 
 📁 Projects
-G-MUL-100-LIL-1-1-myradar-1         2h 13m 15s   ██████████░░░░░░░░░░░░░░░  39.44%
-nova                                1h 26m 4s    ███████░░░░░░░░░░░░░░░░░░  25.48%
-G-CPE-100-LIL-1-1-Cworkshoplib-42   50m 45s      ████░░░░░░░░░░░░░░░░░░░░░  15.02%
-portfolio                           23m 36s      ██░░░░░░░░░░░░░░░░░░░░░░░  6.99%
-portfolio-photos                    13m 2s       █░░░░░░░░░░░░░░░░░░░░░░░░  3.86%
+G-MUL-100-LIL-1-1-myradar-1         2h 13m 15s   ████████████████░░░░░░░░░  62.13%
+G-CPE-100-LIL-1-1-Cworkshoplib-42   50m 45s      ██████░░░░░░░░░░░░░░░░░░░  23.66%
+Downloads                           9m 10s       ██░░░░░░░░░░░░░░░░░░░░░░░  4.27%
+Never Sort By Color                 6m 0s        █░░░░░░░░░░░░░░░░░░░░░░░░  2.80%
+Atelier                             5m 55s       █░░░░░░░░░░░░░░░░░░░░░░░░  2.76%
 
-Total: 5 hrs 23 mins
+Total: 3 hrs 20 mins
 ```
 
 ---
